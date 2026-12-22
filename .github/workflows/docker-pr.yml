@@ -19,7 +19,7 @@ permissions:
 jobs:
   docker:
     name: Build Docker Image
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     if: |
       github.event.action == 'opened' ||
       github.event.action == 'synchronize' ||
